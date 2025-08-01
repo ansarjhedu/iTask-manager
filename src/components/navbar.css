@@ -1,0 +1,5 @@
+li :hover{
+   color: green;
+   text-decoration: underline;
+   cursor: pointer;
+}
